@@ -1,1 +1,143 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приют для животных "Добрые руки"</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">Добрые руки</span>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                ☰
+            </button>
+            
+            <nav>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#about">О приюте</a></li>
+                    <li><a href="#animals">Наши животные</a></li>
+                    <li><a href="#help">Как помочь</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
+    <section class="hero">
+        <div class="container">
+            <h1>Дадим дом каждому питомцу!</h1>
+            <p>Приют "Добрые руки" помогает бездомным животным найти любящую семью.</p>
+            <div class="hero-btns">
+                <a href="#animals" class="btn">Посмотреть животных</a>
+                <a href="#help" class="btn btn-accent">Помочь приюту</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <h2>О нашем приюте</h2>
+            <div class="about-content">
+                <p>Мы спасаем собак и кошек с улиц, оказываем медицинскую помощь и ищем новых хозяев. Наш приют существует с 2016 года.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <span class="stat-number">150+</span>
+                        <span class="stat-text">животных в приюте</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">500+</span>
+                        <span class="stat-text">нашли дом за год</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="animals" id="animals">
+        <div class="container">
+            <h2>Ищут дом</h2>
+            <div class="animals-grid" id="animalsGrid">
+                <!-- Карточки животных загрузятся через JS -->
+            </div>
+        </div>
+    </section>
+
+    <section class="help" id="help">
+        <div class="container">
+            <h2>Как помочь</h2>
+            <div class="help-options">
+                <div class="help-card">
+                    <div class="help-icon">🏠</div>
+                    <h3>Взять животное</h3>
+                    <p>Подарите дом питомцу из приюта</p>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon">💵</div>
+                    <h3>Финансовая помощь</h3>
+                    <p>Пожертвуйте на корм и лечение</p>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon">🤝</div>
+                    <h3>Стать волонтером</h3>
+                    <p>Помогайте ухаживать за животными</p>
+                </div>
+                <div class="help-card">
+                    <div class="help-icon">🎁</div>
+                    <h3>Передать вещи</h3>
+                    <p>Корм, лекарства, игрушки</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contacts">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Приют "Добрые руки"</h3>
+                    <p>г. Москва, ул. Доброты, д. 15</p>
+                    <p>+7 (495) 123-45-67</p>
+                    <p>Ежедневно 10:00 - 19:00</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Подписаться на новости</h3>
+                    <form class="subscribe-form" id="subscribeForm">
+                        <input type="email" placeholder="Ваш email" required>
+                        <button type="submit" class="btn">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; <span id="currentYear">2023</span> Приют для животных "Добрые руки"</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal" id="animalModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <div class="modal-image" id="modalImage"></div>
+                <div class="modal-info">
+                    <h2 id="modalName"></h2>
+                    <div class="modal-details">
+                        <p><strong>Возраст:</strong> <span id="modalAge"></span></p>
+                        <p><strong>Пол:</strong> <span id="modalGender"></span></p>
+                        <p><strong>В приюте:</strong> <span id="modalTime"></span></p>
+                    </div>
+                    <p id="modalDescription"></p>
+                    <button class="btn btn-accent" id="adoptBtn">Забрать домой</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
